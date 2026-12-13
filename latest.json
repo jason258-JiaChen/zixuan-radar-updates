@@ -1,10 +1,10 @@
 {
   "packageId": "cn.zixuan.radar.demo",
-  "versionCode": 6,
-  "versionName": "0.5.1-demo",
+  "versionCode": 7,
+  "versionName": "0.5.2-demo",
   "minSdk": 26,
-  "apkUrl": "https://api.github.com/repos/jason258-JiaChen/zixuan-radar-updates/git/blobs/554ad88be1778060bb04c6271c2b874b53a74e3d",
-  "sha256": "53782cf027262fd937206b4a23f829b3fe8c68fcd92efe628faebf0e5fd72744",
-  "bytes": 66448,
-  "notes": "更新通道迁移为GitHub公共API，版本和安装包均通过该域名读取。\n新增更新错误分类与诊断复制，保留K线、结构图层、名称导入和字体设置。\n本次迁移需要手动覆盖安装一次，后续可在设置中检查更新。"
+  "apkUrl": "https://api.github.com/repos/jason258-JiaChen/zixuan-radar-updates/git/blobs/5314a80a3fe47a9ab649875d61cf6212e3213675",
+  "sha256": "e26fdc93a35df2f84e3672bfb0dbc6ad63dec9b133b156ba3bc603f2035124d3",
+  "bytes": 70606,
+  "notes": "首页撤掉预设演示涨跌幅，改为读取公开行情快照，显示最新价、涨跌幅和源站时间。\n未读取显示 --，失败保留缓存并标注；快照报告使用已读取数据，清理旧演示报告缓存。\n修正版本显示，保留导入、字号、K线结构与GitHub更新功能。\n公开行情可能延迟，不是后台实时异动监控。"
 }
