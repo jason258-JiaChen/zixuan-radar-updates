@@ -1,10 +1,10 @@
 {
   "packageId": "cn.zixuan.radar.demo",
-  "versionCode": 8,
-  "versionName": "0.6.0-demo",
+  "versionCode": 9,
+  "versionName": "0.6.1-demo",
   "minSdk": 26,
-  "apkUrl": "https://api.github.com/repos/jason258-JiaChen/zixuan-radar-updates/git/blobs/b6aa646e4dbd0d7f9771a42ab3bd62abd593cdbd",
-  "sha256": "206dad80c12a62ce2af49b23edc3a1d21c7af74dd96e61bb0ec181b69026c5ac",
-  "bytes": 78864,
-  "notes": "������ͣ�ơ���ͣ����K�߲ο���ɫ���������ߵ�����̬��A�ɰ�δ��Ȩ�۸����С���۵�λ�ƶ���ETF/ST����ѡ����\n��ͼ��MACD֧�ֵ�ѡ�����򻬶��鿴ͬһ���ڣ���������ҳ�������\n����MA5/10/20/60/120��ѡ��ϡ�������BOLL(20,2)��MACD(12,26,9)�������Զ����档\n����ȷ��������ȷ��MACD���ױ���ο�������������ѡ���¼���¼���طŽ����㵱ʱ�ɼ����ݡ�\n����ԭ������ǩ�����ɸ��ǰ�װ������ѡ��������Ϊ�������������ߣ����޺�̨���̻�DeepSeek���档"
+  "apkUrl": "https://api.github.com/repos/jason258-JiaChen/zixuan-radar-updates/git/blobs/b5c9367206289d3aef82ccb48d70500c8fda3ade",
+  "sha256": "5214e75e7b19c6716de319116debe496ff42660a7dcb0acdc87d6e9282bd710c",
+  "bytes": 78929,
+  "notes": "K�ߺ�MACD����˫ָ�ſ��Ŵ������С��Χ����ָ�м��������ţ���ͼ���ɽ�����ָ��ͬ����ʾ��\n������ָ��ѡ/�Ử�鿴���ں�����ҳ����������ŷ�Χ����6������ʷ����ʱ��ʾ���и����������Ϊ�Ѽ�����ʷ��\n��ʾ��ǰ���ڷ�Χ��Ԥ�跶Χ��һ���ص����£��ط����Ų�Խ����ѡ��ֹ���ڡ�\n�����ǵ�ͣ������ɫ��������ѡ���ߡ������ߺ�MACD����ο�������ԭǩ�����ǰ�װ��������ѡ�����á�"
 }
