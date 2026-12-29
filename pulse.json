@@ -1,10 +1,10 @@
 {
   "packageId": "cn.zixuan.pulse",
-  "versionCode": 3,
-  "versionName": "0.3.0",
+  "versionCode": 4,
+  "versionName": "0.4.0",
   "minSdk": 26,
-  "bytes": 3355534,
-  "sha256": "d8e842e11937ae855a46549510cb9eb0e0ea2647af77d946d86c2feb5434fd93",
-  "apkUrl": "https://api.github.com/repos/jason258-JiaChen/zixuan-radar-updates/git/blobs/6931653a6dd7648b595bcdedeae2be69e83ab0bb",
-  "notes": "新增启动和前台自动检查、手动检查、版本提示及应用内下载。下载后核验安装包，安装由你确认。"
+  "bytes": 3367884,
+  "sha256": "e58b69ef26fb8edb1bc48399a7d54eef10ae38475d805c5263e247d3246a0c56",
+  "apkUrl": "https://api.github.com/repos/jason258-JiaChen/zixuan-radar-updates/git/blobs/df56866fa5839cf22f4225c8ab8d9f3e622928e8",
+  "notes": "新增「我的 → 监控诊断」，可发送测试通知、检查后台限制和手动重连。断网恢复后自动重试，支持自选开启腾讯备用行情。更新后请检查本机监控是否开启。"
 }
