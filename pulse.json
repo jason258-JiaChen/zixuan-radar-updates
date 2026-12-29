@@ -1,0 +1,10 @@
+{
+  "packageId": "cn.zixuan.pulse",
+  "versionCode": 3,
+  "versionName": "0.3.0",
+  "minSdk": 26,
+  "bytes": 3355534,
+  "sha256": "d8e842e11937ae855a46549510cb9eb0e0ea2647af77d946d86c2feb5434fd93",
+  "apkUrl": "https://api.github.com/repos/jason258-JiaChen/zixuan-radar-updates/git/blobs/6931653a6dd7648b595bcdedeae2be69e83ab0bb",
+  "notes": "新增启动和前台自动检查、手动检查、版本提示及应用内下载。下载后核验安装包，安装由你确认。"
+}
