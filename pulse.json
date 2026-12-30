@@ -1,10 +1,10 @@
 {
   "packageId": "cn.zixuan.pulse",
-  "versionCode": 4,
-  "versionName": "0.4.0",
+  "versionCode": 5,
+  "versionName": "0.4.1",
   "minSdk": 26,
   "bytes": 3367884,
-  "sha256": "e58b69ef26fb8edb1bc48399a7d54eef10ae38475d805c5263e247d3246a0c56",
-  "apkUrl": "https://api.github.com/repos/jason258-JiaChen/zixuan-radar-updates/git/blobs/df56866fa5839cf22f4225c8ab8d9f3e622928e8",
-  "notes": "新增「我的 → 监控诊断」，可发送测试通知、检查后台限制和手动重连。断网恢复后自动重试，支持自选开启腾讯备用行情。更新后请检查本机监控是否开启。"
+  "sha256": "860664976915e300a3f7d2d7f68ee27d412414c814691e0aa241576a2e0be9f5",
+  "apkUrl": "https://api.github.com/repos/jason258-JiaChen/zixuan-radar-updates/git/blobs/a89448305a91af0a925cd40998a4c4a7bc04b037",
+  "notes": "修复点“立即重试”导致备用行情迟迟不启动的问题。已允许腾讯备用行情时，主源缺失或超时可当轮补取。诊断页分开显示两个来源的结果。更新后请检查本机监控和备用行情开关。"
 }
