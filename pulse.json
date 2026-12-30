@@ -1,10 +1,10 @@
 {
   "packageId": "cn.zixuan.pulse",
-  "versionCode": 6,
-  "versionName": "0.4.2",
+  "versionCode": 7,
+  "versionName": "0.4.3",
   "minSdk": 26,
-  "bytes": 3371980,
-  "sha256": "88a1b431b47a03a528988e3d942307b44da0c0abbd4dde7beb2f87f93900796d",
-  "apkUrl": "https://api.github.com/repos/jason258-JiaChen/zixuan-radar-updates/git/blobs/7d739a8d69618cb86d95ee4227db5b76216512d3",
-  "notes": "自选和本机监控从 10 只扩展到 30 只，股票、ETF 合计。支持粘贴多个六位代码批量添加，截图识别可全选。更新后请查看本机监控状态。"
+  "bytes": 3376140,
+  "sha256": "0fb3499bb53c9befcb58f9a8e26b82faa68451db1e0ac9e75005e61c97b93372",
+  "apkUrl": "https://api.github.com/repos/jason258-JiaChen/zixuan-radar-updates/git/blobs/5713a156e54e267b40bcaa825dad9f3a190fd422",
+  "notes": "新增上午盘和下午盘独立定时监控。默认北京时间 09:30–11:30、13:00–15:00，跳过周末和已收录的休市日。到点暂停行情和异动提醒，首页显示下次启动时间。更新后请在「我的」确认本机监控已开启。"
 }
