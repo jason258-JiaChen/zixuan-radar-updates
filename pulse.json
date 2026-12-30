@@ -1,10 +1,10 @@
 {
   "packageId": "cn.zixuan.pulse",
-  "versionCode": 5,
-  "versionName": "0.4.1",
+  "versionCode": 6,
+  "versionName": "0.4.2",
   "minSdk": 26,
-  "bytes": 3367884,
-  "sha256": "860664976915e300a3f7d2d7f68ee27d412414c814691e0aa241576a2e0be9f5",
-  "apkUrl": "https://api.github.com/repos/jason258-JiaChen/zixuan-radar-updates/git/blobs/a89448305a91af0a925cd40998a4c4a7bc04b037",
-  "notes": "修复点“立即重试”导致备用行情迟迟不启动的问题。已允许腾讯备用行情时，主源缺失或超时可当轮补取。诊断页分开显示两个来源的结果。更新后请检查本机监控和备用行情开关。"
+  "bytes": 3371980,
+  "sha256": "88a1b431b47a03a528988e3d942307b44da0c0abbd4dde7beb2f87f93900796d",
+  "apkUrl": "https://api.github.com/repos/jason258-JiaChen/zixuan-radar-updates/git/blobs/7d739a8d69618cb86d95ee4227db5b76216512d3",
+  "notes": "自选和本机监控从 10 只扩展到 30 只，股票、ETF 合计。支持粘贴多个六位代码批量添加，截图识别可全选。更新后请查看本机监控状态。"
 }
