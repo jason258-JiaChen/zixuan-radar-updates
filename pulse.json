@@ -1,10 +1,10 @@
 {
   "packageId": "cn.zixuan.pulse",
-  "versionCode": 7,
-  "versionName": "0.4.3",
+  "versionCode": 8,
+  "versionName": "0.4.4",
   "minSdk": 26,
-  "bytes": 3376140,
-  "sha256": "0fb3499bb53c9befcb58f9a8e26b82faa68451db1e0ac9e75005e61c97b93372",
-  "apkUrl": "https://api.github.com/repos/jason258-JiaChen/zixuan-radar-updates/git/blobs/5713a156e54e267b40bcaa825dad9f3a190fd422",
-  "notes": "新增上午盘和下午盘独立定时监控。默认北京时间 09:30–11:30、13:00–15:00，跳过周末和已收录的休市日。到点暂停行情和异动提醒，首页显示下次启动时间。更新后请在「我的」确认本机监控已开启。"
+  "bytes": 3388557,
+  "sha256": "eb4685ce4469ba4fa8dac01535d034578ade7517b194580e3e822217b6bc540e",
+  "apkUrl": "https://api.github.com/repos/jason258-JiaChen/zixuan-radar-updates/git/blobs/e24c99d47e2fac64e6ac705d7d72dd4672c16088",
+  "notes": "新增「自选 → 管理」，可批量移出并在 10 秒内撤销。修复错过收盘后仍显示盘中数据的问题。午休或收盘后可在「复盘 → 补齐数据」核对分时和 ETF 净值。补充腾讯行情指标，增加净值备用查询和核对时间。"
 }
