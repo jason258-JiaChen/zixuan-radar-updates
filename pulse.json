@@ -1,10 +1,10 @@
 {
   "packageId": "cn.zixuan.pulse",
-  "versionCode": 8,
-  "versionName": "0.4.4",
+  "versionCode": 9,
+  "versionName": "0.5.0",
   "minSdk": 26,
-  "bytes": 3388557,
-  "sha256": "eb4685ce4469ba4fa8dac01535d034578ade7517b194580e3e822217b6bc540e",
-  "apkUrl": "https://api.github.com/repos/jason258-JiaChen/zixuan-radar-updates/git/blobs/e24c99d47e2fac64e6ac705d7d72dd4672c16088",
-  "notes": "新增「自选 → 管理」，可批量移出并在 10 秒内撤销。修复错过收盘后仍显示盘中数据的问题。午休或收盘后可在「复盘 → 补齐数据」核对分时和 ETF 净值。补充腾讯行情指标，增加净值备用查询和核对时间。"
+  "bytes": 3401033,
+  "sha256": "5a39feb98a655b73c5596841c726eaf451d2bee81a8059319ad57f13e478ff74",
+  "apkUrl": "https://api.github.com/repos/jason258-JiaChen/zixuan-radar-updates/git/blobs/cd237c01c4d182e41dcc07e7f020f6c94d5fe1d7",
+  "notes": "新增异动评分、分时追踪和分组统计。复盘可查看缺项，诊断可逐只查看采样间断。净值更新显示 ETF 名称。修复阈值边界和小额放量误标。开启自动检查后，每次回到前台立即检查更新。"
 }
